@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RightPDF AI Converter</string>
+    <string name="app_description">Premium PDF &amp; AI Document Suite</string>
+    <string name="file_provider_authority">com.rightpdf.converter.fileprovider</string>
+</resources>

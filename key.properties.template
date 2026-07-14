@@ -1,0 +1,25 @@
+# =============================================================================
+# KEY SIGNING CONFIGURATION — Copy to key.properties (NOT committed to git)
+# =============================================================================
+# This file configures the Android release signing.
+# Copy this template: cp key.properties.template key.properties
+# Then fill in your actual keystore values below.
+
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=rightpdf_key
+storeFile=../rightpdf_release.jks
+
+# To create a new keystore, run:
+# keytool -genkey -v \
+#   -keystore rightpdf_release.jks \
+#   -keyalg RSA \
+#   -keysize 2048 \
+#   -validity 10000 \
+#   -alias rightpdf_key \
+#   -dname "CN=RightPDF AI, OU=Mobile, O=RightPDF, L=YourCity, S=YourState, C=US"
+#
+# CRITICAL: Keep your .jks file and this key.properties file safe.
+# If you lose the keystore, you cannot update your app on Google Play.
+# Store both in a secure, backed-up location (password manager, secure cloud).
+# NEVER commit key.properties or .jks to version control.

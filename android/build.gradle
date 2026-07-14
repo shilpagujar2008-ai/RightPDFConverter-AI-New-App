@@ -1,0 +1,23 @@
+// Plugin versions (AGP, Kotlin, Google Services, Crashlytics) are declared
+// centrally in settings.gradle's `plugins {}` block. Do not add a
+// `buildscript {}` block here -- declaring classpaths in both places causes
+// duplicate plugin application / version conflicts with modern AGP.
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
